@@ -6,11 +6,11 @@ DEVOPS LAB NOTES
 
 If Jenkins is still on the Unlock Jenkins page, use:
 
-sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+- sudo cat /var/lib/jenkins/secrets/initialAdminPassword
 
 1.2 Forgot Jenkins Username
 
-sudo ls /var/lib/jenkins/users
+- sudo ls /var/lib/jenkins/users
 
 1.3 Default Credentials
 
@@ -22,7 +22,7 @@ sudo ls /var/lib/jenkins/users
 
 2.1 Remove Existing Credentials
 
-git credential-manager erase
+- git credential-manager erase
 
 
 3. Useful Links
